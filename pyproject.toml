@@ -1,0 +1,27 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["vol_forge*"]
+
+[project]
+name = "volForge"
+version = "0.3.0"
+description = "Implied Vol Forging"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.0",
+    "pandera[polars]>=0.32.0",
+    "polars>=1.42.0",
+    "pyarrow>=24.0.0",
+    "pydantic>=2.13.4",
+    "pydantic-settings>=2.14.2",
+    "pyqt6>=6.11.0",
+    "pytest>=9.1.1",
+    "scipy>=1.18.0",
+    "thetadata>=1.0.9",
+]

@@ -1,0 +1,11 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+COLUMN_EXPIRY_DATE = "expiry_date"
+COLUMN_FORWARD = "forward"
+COLUMN_TTM = "ttm"
+COLUMN_STRIKE = "strike"
+COLUMN_MID_IMPLIED_VOL = "mid_implied_vol"
+COLUMN_ASK_IMPLIED_VOL = "ask_implied_vol"
+COLUMN_BID_IMPLIED_VOL = "bid_implied_vol"
+COLUMN_BASE_DATE = "base_date"
+COLUMN_STRIKE = "strike"
+COLUMN_UNDERLYING_TICKER = "underlying_ticker"
